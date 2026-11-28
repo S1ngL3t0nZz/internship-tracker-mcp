@@ -1,0 +1,15 @@
+# Personal data - never commit (H2 database, Excel tracker)
+demo/data/
+*.mv.db
+*.lock.db
+*.trace.db
+*.mv.db.bak
+*.mv.txt
+*.xlsx
+
+# Logs
+*.log
+*.log.*.gz
+
+# Build output
+target/
